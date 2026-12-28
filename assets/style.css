@@ -80,3 +80,43 @@
 .author-affils sup,.author-notes sup{margin-left:0;margin-right:2px}
 .author-notes{margin:0;display:flex;flex-wrap:wrap;justify-content:center;gap:4px 18px;font-size:12.5px;line-height:1.4;color:var(--muted)}
 @media(max-width:660px){.hero-authors{margin:14px auto 16px;gap:5px}.author-list{gap:4px 14px;font-size:15px}.author-affils{gap:3px 16px;font-size:13px}.author-notes{gap:3px 14px;font-size:12px}}
+
+/* Resource CTA buttons */
+.hero-links{margin:20px auto 22px;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px}
+.resource-btn{display:inline-flex;align-items:center;gap:8px;padding:9px 18px;border:1px solid #cddadd;border-radius:999px;background:var(--white);color:var(--ink);font-size:14px;font-weight:600;letter-spacing:-.01em;box-shadow:0 2px 8px rgba(20,56,62,.05);transition:transform .16s,border-color .16s,background .16s,box-shadow .16s,color .16s}
+.resource-btn .icon{width:17px;height:17px;color:var(--teal);transition:color .16s}
+.resource-btn:hover{transform:translateY(-1px);border-color:var(--teal);background:#f3faf8;color:var(--teal);box-shadow:0 6px 16px rgba(20,107,99,.12)}
+.resource-btn.primary{border-color:var(--teal);background:var(--teal);color:#fff;box-shadow:0 4px 14px rgba(20,107,99,.22)}
+.resource-btn.primary .icon{color:#fff}
+.resource-btn.primary:hover{background:#105b54;border-color:#105b54;color:#fff;box-shadow:0 8px 20px rgba(20,107,99,.28)}
+.resource-btn.subtle{background:#f7fafa;color:#465a63;border-color:var(--line)}
+.resource-btn.subtle:hover{background:#eef7f5;color:var(--teal);border-color:#a8cac4}
+@media(max-width:660px){.hero-links{margin:16px auto 18px;gap:8px}.resource-btn{padding:8px 14px;font-size:13px;gap:6px}.resource-btn .icon{width:15px;height:15px}}
+
+/* Paper overview (Abstract + Method Pipeline) */
+.paper-overview{padding:52px 0 46px;background:var(--white);border-bottom:1px solid var(--line);scroll-margin-top:88px}
+.overview-eyebrow{margin:0 0 6px;font-size:11.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--teal)}
+.abstract-block{max-width:900px;margin:0 auto 44px;text-align:center}
+.abstract-block h2{margin:0 0 16px;font-size:clamp(22px,2.4vw,28px);line-height:1.3;letter-spacing:-.6px;font-weight:600;color:var(--ink)}
+.abstract-text{margin:0;text-align:justify;text-align-last:left;font-size:15.5px;line-height:1.8;color:#3d5058}
+.abstract-text strong{color:var(--ink);font-weight:650}
+.method-block{max-width:1060px;margin:0 auto;padding-top:36px;border-top:1px solid var(--line)}
+.method-header{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:18px;flex-wrap:wrap}
+.method-header h3{margin:0;font-size:clamp(20px,2.2vw,25px);line-height:1.3;letter-spacing:-.5px;font-weight:600;color:var(--ink)}
+.method-tag{font-size:12.5px;font-weight:550;color:var(--teal);background:var(--teal-soft);border:1px solid #caddd6;border-radius:999px;padding:4px 12px;white-space:nowrap}
+.pipeline-card{margin:0;background:var(--white);border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:0 8px 28px rgba(17,46,52,.06)}
+.pipeline-card img{display:block;width:100%;height:auto;padding:18px 18px 10px;background:#fff}
+.pipeline-card figcaption{display:grid;grid-template-columns:1fr 1fr;gap:22px;padding:16px 22px 20px;border-top:1px solid #edf2f3;background:#f9fbfb;font-size:13.5px;line-height:1.68;color:var(--muted)}
+.pipeline-card figcaption strong{color:var(--ink);font-weight:650}
+
+/* BibTeX citation block */
+.bibtex-section{margin:10px 0 18px;padding:28px 0 8px;border-top:1px solid var(--line);scroll-margin-top:100px}
+.bibtex-header{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:14px}
+.bibtex-header h2{margin:0;font-size:24px;line-height:1.25;letter-spacing:-.5px;font-weight:600;color:var(--ink)}
+.copy-bibtex-btn{display:inline-flex;align-items:center;gap:7px;padding:7px 14px;border:1px solid #cddadd;border-radius:7px;background:var(--white);color:#3a5059;font-size:13px;font-weight:600;transition:border-color .16s,background .16s,color .16s}
+.copy-bibtex-btn .icon{width:15px;height:15px;color:var(--teal)}
+.copy-bibtex-btn:hover{border-color:var(--teal);background:var(--teal-soft);color:var(--teal)}
+.copy-bibtex-btn.copied{border-color:var(--teal);background:var(--teal);color:#fff}
+.copy-bibtex-btn.copied .icon{color:#fff}
+.bibtex-code{margin:0;padding:18px 20px;border:1px solid var(--line);border-radius:10px;background:var(--white);overflow-x:auto;font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;font-size:13px;line-height:1.65;color:#273b44;box-shadow:0 2px 10px rgba(17,46,52,.04)}
+@media(max-width:760px){.paper-overview{padding:36px 0 32px}.abstract-block{margin-bottom:32px;text-align:left}.abstract-text{font-size:14.5px;line-height:1.72;text-align:left}.method-block{padding-top:26px}.pipeline-card img{padding:10px 10px 6px}.pipeline-card figcaption{grid-template-columns:1fr;gap:12px;padding:14px 16px 16px;font-size:13px}.bibtex-code{padding:14px 15px;font-size:12px}}

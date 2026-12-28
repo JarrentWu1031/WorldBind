@@ -422,4 +422,38 @@
   });
   first.addEventListener('loadedmetadata', updateTime);
   filterCases();
+
+  const copyBtn = document.getElementById('copy-bibtex');
+  const bibtexEl = document.getElementById('bibtex-text');
+  if (copyBtn && bibtexEl) {
+    let copyTimer = null;
+    copyBtn.addEventListener('click', async () => {
+      const text = bibtexEl.textContent.trim();
+      let ok = false;
+      try {
+        await navigator.clipboard.writeText(text);
+        ok = true;
+      } catch {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.append(ta);
+        ta.select();
+        try { ok = document.execCommand('copy'); } catch {}
+        ta.remove();
+      }
+      if (!ok) return;
+      copyBtn.classList.add('copied');
+      copyBtn.querySelector('use')?.setAttribute('href', '#icon-check');
+      const label = copyBtn.querySelector('span');
+      if (label) label.textContent = 'Copied!';
+      clearTimeout(copyTimer);
+      copyTimer = setTimeout(() => {
+        copyBtn.classList.remove('copied');
+        copyBtn.querySelector('use')?.setAttribute('href', '#icon-copy');
+        if (label) label.textContent = 'Copy BibTeX';
+      }, 2000);
+    });
+  }
 })();
