@@ -1,7 +1,12 @@
-WorldBind — Anonymous Supplementary Video Results
+WorldBind: Surfel-Anchored Memory for Persistent World Generation — Project Page
 
-Open index.html in a modern browser after extracting the entire archive.
-Keep the folder structure intact; all files are local and no installation or network connection is required.
+Authors:
+Zijie Wu^{1,2}, Wenbo Hu^{2†}, Wangbo Yu^{2}, Kunhao Liu^{2}, Menghan Xia^{1}, Ying Shan^{2}, Xiang Bai^{1*}
+1 Huazhong University of Science and Technology
+2 ARC Lab, Tencent IEG
+† Project lead.  * Corresponding author.
+
+Open index.html in a modern browser (or visit https://jarrentwu1031.github.io/WorldBind) to browse the video results.
 
 Select a thumbnail to open the video viewer.
 Use the version and camera-motion filters to browse the cases.
