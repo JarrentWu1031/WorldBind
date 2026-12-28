@@ -17,5 +17,3 @@ If embedded playback is unavailable, open the corresponding MP4 file directly.
 Base: 50 denoising steps.
 Fast: 6 denoising steps for subsequent chunks; 12 for the initial chunk.
 Video frame rates, frame counts, resolution, and duration are preserved from the original exports.
-
-Contents: 24 full-sequence videos (3 teaser sequences and 21 benchmark videos across 18 cases).
