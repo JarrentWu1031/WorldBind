@@ -469,6 +469,9 @@
         demoYt.hidden = useMp4;
         demoMp4.hidden = !useMp4;
         if (!useMp4) {
+          if (!demoYt.getAttribute('src') && demoYt.dataset.src) {
+            demoYt.src = demoYt.dataset.src;
+          }
           try { demoMp4.pause(); } catch {}
         }
       });
