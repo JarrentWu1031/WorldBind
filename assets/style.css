@@ -17,6 +17,11 @@
 @media(max-width:660px){.brand-mark{width:34px;height:24px}.brand{gap:8px}.hero h1.hero-logo{margin:16px auto 6px}.hero-logo img{width:min(430px,100%)}}
 @media(max-width:400px){.brand-mark{width:30px;height:23px}.brand{gap:6px}}
 
+/* Full Demo Video spotlight */
+.demo-showcase{max-width:940px;margin:8px auto 28px;text-align:left;scroll-margin-top:96px}
+.demo-video-card{background:#091216;border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:0 12px 38px rgba(17,46,52,.10)}
+.demo-video-player{display:block;width:100%;aspect-ratio:16/9;background:#091216}
+
 /* Teaser video showcase (single-stage featured player + switcher) */
 .teaser-showcase{max-width:940px;margin:6px auto 0;text-align:left;scroll-margin-top:96px}
 .teaser-bar{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:12px;padding:0 2px}

@@ -1,5 +1,100 @@
 window.WORLDBIND_TEASERS = [
   {
+    "id": "teaser_exit08",
+    "title": "EXIT 08 subway passage",
+    "category": "teaser",
+    "kind": "teaser",
+    "protocol": "6-DoF Loop",
+    "motion": "6-DoF walkback & return",
+    "summary": "Overhead EXIT 08 signage, graphic posters, and newly explored corridors lock cleanly across a 6-DoF excursion and return.",
+    "videos": {
+      "base": {
+        "src": "teaser_videos/teaser_exit08.mp4",
+        "poster": "assets/posters/teaser--exit08.jpg",
+        "frames": 513,
+        "fps": 16,
+        "duration": 32.0625,
+        "bytes": 3332542
+      }
+    }
+  },
+  {
+    "id": "teaser_rally27",
+    "title": "Pink rally #27 & duck",
+    "category": "teaser",
+    "kind": "teaser",
+    "protocol": "6-DoF Orbit",
+    "motion": "Wide 6-DoF exploration",
+    "summary": "Door number 27, roof rubber duck, and pit-garage geometry stay coherent across wide multi-view exploration and return.",
+    "videos": {
+      "base": {
+        "src": "teaser_videos/teaser_rally27.mp4",
+        "poster": "assets/posters/teaser--rally27.jpg",
+        "frames": 641,
+        "fps": 16,
+        "duration": 40.0625,
+        "bytes": 6603467
+      }
+    }
+  },
+  {
+    "id": "teaser_osaka_records",
+    "title": "Osaka vinyl record shop",
+    "category": "teaser",
+    "kind": "teaser",
+    "protocol": "Room Explore",
+    "motion": "Multi-wall indoor explore",
+    "summary": "Dense album covers, warm signage, and indoor shelving persist across wide multi-wall room exploration.",
+    "videos": {
+      "base": {
+        "src": "teaser_videos/teaser_osaka_records.mp4",
+        "poster": "assets/posters/teaser--osaka_records.jpg",
+        "frames": 641,
+        "fps": 16,
+        "duration": 40.0625,
+        "bytes": 5724214
+      }
+    }
+  },
+  {
+    "id": "teaser_jdm_garage",
+    "title": "JDM underground garage",
+    "category": "teaser",
+    "kind": "teaser",
+    "protocol": "6-DoF Orbit",
+    "motion": "Wide 6-DoF exploration",
+    "summary": "Collectible sports cars, wheel racks, and wall murals stay geometrically aligned through deep garage exploration.",
+    "videos": {
+      "base": {
+        "src": "teaser_videos/teaser_jdm_garage.mp4",
+        "poster": "assets/posters/teaser--jdm_garage.jpg",
+        "frames": 641,
+        "fps": 16,
+        "duration": 40.0625,
+        "bytes": 4870353
+      }
+    }
+  },
+  {
+    "id": "teaser_bedroom90s",
+    "title": "90s nostalgic bedroom",
+    "category": "teaser",
+    "kind": "teaser",
+    "protocol": "Room Explore",
+    "motion": "Multi-wall indoor explore",
+    "summary": "CRT television, wall posters, shelves, and bedroom props remain consistent across a full indoor exploration loop.",
+    "videos": {
+      "base": {
+        "src": "teaser_videos/teaser_bedroom90s.mp4",
+        "poster": "assets/posters/teaser--bedroom90s.jpg",
+        "frames": 641,
+        "fps": 16,
+        "duration": 40.0625,
+        "bytes": 6272519
+      }
+    }
+  },
+  {
     "id": "teaser_classroom",
     "title": "Chalkboard classroom",
     "category": "teaser",
@@ -15,44 +110,6 @@ window.WORLDBIND_TEASERS = [
         "fps": 16,
         "duration": 60.0625,
         "bytes": 4665127
-      }
-    }
-  },
-  {
-    "id": "teaser_times_square",
-    "title": "Urban plaza billboard",
-    "category": "teaser",
-    "kind": "teaser",
-    "protocol": "Out-and-back + strafe",
-    "motion": "Back-facing out-and-back + strafe",
-    "summary": "Plaza billboard typography and surrounding stonework remain crisp after wide exploration.",
-    "videos": {
-      "base": {
-        "src": "teaser_videos/times_square_worldbind_back_facing_outback_then_strafe_v4.mp4",
-        "poster": "assets/posters/teaser--times_square.jpg",
-        "frames": 805,
-        "fps": 16,
-        "duration": 50.3125,
-        "bytes": 10102807
-      }
-    }
-  },
-  {
-    "id": "teaser_desert_monolith",
-    "title": "Desert monolith circle",
-    "category": "teaser",
-    "kind": "teaser",
-    "protocol": "Out-and-back + strafe",
-    "motion": "Back-facing out-and-back + strafe",
-    "summary": "Carved emblem, stone circle pillars, and distant mesas persist consistently on return.",
-    "videos": {
-      "base": {
-        "src": "teaser_videos/desert_monolith_worldbind_back_facing_outback_then_strafe_v4.mp4",
-        "poster": "assets/posters/teaser--desert_monolith.jpg",
-        "frames": 805,
-        "fps": 16,
-        "duration": 50.3125,
-        "bytes": 8543514
       }
     }
   }
@@ -179,7 +236,7 @@ window.WORLDBIND_CASES = [
         "frames": 357,
         "fps": 16,
         "duration": 22.3125,
-        "bytes": 3638123
+        "bytes": 3552730
       },
       "fast": {
         "src": "orbia_fast/short/case_0231.mp4",
