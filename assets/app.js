@@ -456,4 +456,22 @@
       }, 2000);
     });
   }
+
+  // Demo video source switcher (YouTube embed <-> Direct MP4 fallback)
+  const demoYt = document.getElementById('demo-yt-frame');
+  const demoMp4 = document.getElementById('demo-mp4-player');
+  const demoBtns = document.querySelectorAll('[data-demo-source]');
+  if (demoYt && demoMp4 && demoBtns.length) {
+    demoBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const useMp4 = btn.dataset.demoSource === 'mp4';
+        demoBtns.forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+        demoYt.hidden = useMp4;
+        demoMp4.hidden = !useMp4;
+        if (!useMp4) {
+          try { demoMp4.pause(); } catch {}
+        }
+      });
+    });
+  }
 })();

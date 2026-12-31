@@ -19,8 +19,12 @@
 
 /* Full Demo Video spotlight */
 .demo-showcase{max-width:940px;margin:8px auto 28px;text-align:left;scroll-margin-top:96px}
+.demo-bar-actions{display:flex;align-items:center;gap:10px;flex-shrink:0}
+.demo-ext-link{font-size:12.5px;font-weight:600;color:var(--teal);white-space:nowrap}
+.demo-ext-link:hover{text-decoration:underline;text-underline-offset:3px}
 .demo-video-card{background:#091216;border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:0 12px 38px rgba(17,46,52,.10)}
-.demo-video-player{display:block;width:100%;aspect-ratio:16/9;background:#091216}
+.demo-video-player,.demo-yt-frame{display:block;width:100%;aspect-ratio:16/9;border:0;background:#091216}
+@media(max-width:660px){.demo-showcase .teaser-bar{flex-direction:column;align-items:flex-start;gap:8px}}
 
 /* Teaser video showcase (single-stage featured player + switcher) */
 .teaser-showcase{max-width:940px;margin:6px auto 0;text-align:left;scroll-margin-top:96px}
